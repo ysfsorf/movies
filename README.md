@@ -2,13 +2,6 @@
 
 Empty Nuxt 4 + TypeScript project.
 
-## Run
-
-```bash
-npm install
-npm run dev        # http://localhost:3000
-npm run typecheck
-```
 
 ## Movies API
 
@@ -21,7 +14,6 @@ Base URL: `https://api.tvmaze.com`
 |----------|---------|
 | `GET /shows` | The list of movies (array) |
 | `GET /shows/:id` | One movie, for example `/shows/1` |
-| `GET /search/shows?q=:text` | Search by name, for example `/search/shows?q=batman` |
 
 ### One movie
 
@@ -44,14 +36,3 @@ The object has more fields than shown here; these are the useful ones.
 
 `image`, `premiered`, `summary` and `rating.average` can be `null`.
 
-### Search
-
-`/search/shows` wraps each result with a relevance score:
-
-```json
-[
-  { "score": 0.9, "show": { "id": 975, "name": "Batman" } }
-]
-```
-
-`show` has the same shape as one movie above.
